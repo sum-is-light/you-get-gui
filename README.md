@@ -2,6 +2,7 @@
 
 一个基于 you-get 的科幻风格 GUI 下载工具，支持多平台视频下载，支持清晰度选择、cookies 认证等高级功能。
 
+![alt text](asset/image.png)
 ## 📦 功能特性
 
 ### 核心功能
@@ -99,7 +100,9 @@ you-get/
 ** 打包为可执行文件 **
 ```bash
 # 打包为可执行文件
-pyinstaller -F -w --upx-dir=dist\upx -i asset\app_32x32.ico main.py
+pyinstaller -F -i asset\app_32x32.ico main.py
+这里使用 -w 参数隐藏控制台窗口，但会导致程序运行时报错，故这里没有使用 -w参数。
+# pyinstaller -F -w --upx-dir=dist\upx -i asset\app_32x32.ico main.py
 ```
 
 ## 🎨 界面设计
