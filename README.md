@@ -20,14 +20,14 @@
 ## 🚀 快速开始
 
 ### 环境要求
-- Python 3.6+
+- Python 3.11+
 - you-get
 - tkinter (Python 标准库)
 
 ### 安装依赖
 ```bash
-# 安装 you-get
-pip install you-get
+# 安装依赖
+uv install -r requirements.txt
 ```
 
 ### 运行程序
@@ -73,7 +73,7 @@ you-get/
 ├── src/
 │   ├── __init__.py      # 包初始化
 │   └── gui.py           # 科幻风格 GUI 主程序
-├── main.py              # 命令行示例
+├── main.py              # 主程序
 └── README.md            # 项目文档
 ```
 
@@ -94,6 +94,13 @@ you-get/
 - **tkinter**：GUI 框架
 - **you-get**：视频下载核心库
 - **threading**：多线程处理
+
+### 其他bash 命令
+** 打包为可执行文件 **
+```bash
+# 打包为可执行文件
+pyinstaller -F -w --upx-dir=dist\upx -i asset\app_32x32.ico main.py
+```
 
 ## 🎨 界面设计
 

@@ -1,0 +1,2 @@
+pyinstaller
+you-get==0.4.1743
